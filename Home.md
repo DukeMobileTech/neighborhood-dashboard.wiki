@@ -1,2 +1,3 @@
 # What Is The Neighborhood Dashboard?
 The Neighborhood Dashboard (NBD) is an open tool developed by researchers from Hasselt University (Belgium) and Duke University (USA) to quickly collect and aggregate spatial data (for example volunteered geographic information (VGI) or open geospatial data through any API or platform) around different point of interests (POIs) (e.g. home locations of subjects from social science research). The collected data can be viewed and inspected in any web browser and later used for further analysis.
+1. [Preparing the input files](https://github.com/DukeMobileTech/neighborhood-dashboard/wiki/Preparing-The-Input-Files)
